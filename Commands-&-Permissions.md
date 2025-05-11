@@ -1,4 +1,4 @@
-MultiEconomy commands are split into two separate groups, **user** commands and **admin** commands.
+RealEconomy commands are split into two separate groups, **user** commands and **admin** commands.
 
 # User Commands
 
@@ -6,7 +6,7 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 **Usage:** ``/pay <player> <amount> [currency]``
 
-**Permission:** ``multieconomy.user.command.pay``
+**Permission:** ``realeconomy.user.command.pay``
 
 **Description:** Used for players to pay each other. If the currency is excluded, the default currency from the config is used.
 
@@ -18,7 +18,7 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 **Aliases:** ``bal``
 
-**Permission:** ``multieconomy.user.command.bal``
+**Permission:** ``realeconomy.user.command.bal``
 
 **Description:** Used to check the balance of a player. If no player is specified, the command will get the balances of the player who ran the command.
 
@@ -30,7 +30,7 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 **Aliases:** ``baltop``
 
-**Permission:** ``multieconomy.user.command.baltop``
+**Permission:** ``realeconomy.user.command.baltop``
 
 **Description:** Used to check the balance of a player. If no player is specified, the command will get the balances of the player who ran the command.
 
@@ -38,53 +38,53 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 # Admin Commands
 
-All admin commands are prefixed with the mods base command ``multieconomy``. The base command has the aliases ``multieco, meco``. For the sake of this wiki, I will be using the alias ``meco`` in the usage of the admin commands.
+All admin commands are prefixed with the mods base command ``realeconomy``. The base command has the aliases ``multieco, reco``. For the sake of this wiki, I will be using the alias ``reco`` in the usage of the admin commands.
 
 ## Help
 
-**Usage:** ``/meco help``
+**Usage:** ``/reco help``
 
-**Permission:** ``multieconomy.admin.help``
+**Permission:** ``realeconomy.admin.help``
 
-**Description:** Displays all the MultiEconomy commands. If the user doesn't have the permission given above, the command will only show player commands.
+**Description:** Displays all the RealEconomy commands. If the user doesn't have the permission given above, the command will only show player commands.
 
 ***
 
 ## Add
 
-**Usage:** ``/meco add <player> <currency> <amount>``
+**Usage:** ``/reco add <player> <currency> <amount>``
 
-**Permission:** ``multieconomy.admin.add``
+**Permission:** ``realeconomy.admin.add``
 
-**Description:** Adds money to a players balance. 
+**Description:** Adds money to players balance. 
 
 ***
 
 ## Remove
 
-**Usage:** ``/meco remove <player> <currency> <amount>``
+**Usage:** ``/reco remove <player> <currency> <amount>``
 
-**Permission:** ``multieconomy.admin.remove``
+**Permission:** ``realeconomy.admin.remove``
 
-**Description:** Removes money from a players balance.
+**Description:** Removes money from the player balance.
 
 ***
 
 ## Set
 
-**Usage:** ``/meco set <player> <currency> <amount>``
+**Usage:** ``/reco set <player> <currency> <amount>``
 
-**Permission:** ``multieconomy.admin.set``
+**Permission:** ``realeconomy.admin.set``
 
-**Description:** Sets a players balance to a given value.
+**Description:** Sets a player balance to a given value.
 
 ***
 
 ## Clear
 
-**Usage:** ``/meco clear <player> <currency>``
+**Usage:** ``/reco clear <player> <currency>``
 
-**Permission:** ``multieconomy.admin.clear``
+**Permission:** ``realeconomy.admin.clear``
 
 **Description:** Wipes a players balance, essentially setting it to 0.
 
@@ -92,9 +92,9 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ## Reload
 
-**Usage:** ``/meco reload``
+**Usage:** ``/reco reload``
 
-**Permission:** ``multieconomy.admin.reload``
+**Permission:** ``realeconomy.admin.reload``
 
 **Description:** Reloads the mod.
 
@@ -104,6 +104,6 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ## Notify
 
-**Permission:** ``multieconomy.admin.notify``
+**Permission:** ``realeconomy.admin.notify``
 
 **Description:** Notifies the user on login of any errors from the mod.

@@ -2,7 +2,7 @@
 
 _Only a few placeholders are currently implemented, with the possibility of more to come if they are wanted._
 
-**All Placeholders follow the format ``%multieconomy:[PLACEHOLDER]%``. For example, the Default Balance placeholder would be ``%multieconomy:currency%``**
+**All Placeholders follow the format ``%realeconomy:[PLACEHOLDER]%``. For example, the Default Balance placeholder would be ``%realeconomy:currency%``**
 
 ## Default Balance
 

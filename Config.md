@@ -26,4 +26,4 @@
 - **singular**: The name of a single value of the currency. Will be used when displaying a value of ``1``.
 - **plural**: The name of a plural value of the currency. Will be used when displaying a value of ``>1``.
 - **startBalance**: The amount you want players to start with.
-- **allowPayments**: If you want players to be able to use the currency in /pay, set to ``true``. Otherwise set to ``false``.
+- **allowPayments**: If you want players to be able to use the currency in /pay, set to ``true``. Otherwise, set to ``false``.
