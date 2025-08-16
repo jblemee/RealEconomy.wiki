@@ -1,5 +1,14 @@
 RealEconomy commands are split into two separate groups, **user** commands and **admin** commands.
 
+# TL;DR
+
+```
+/op <User>
+/luckperms user <User> permission set luckperms.* true
+/lp group default permission set realeconomy.user.command.* true
+/lp group default permission set realeconomy.admin.command.* false
+```
+
 # User Commands
 
 ## Pay
